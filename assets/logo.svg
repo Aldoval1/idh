@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 132 608 630">
+  <defs>
+    <clipPath id="barra"><path d="M122 160H678V197L622 340 578 308H222L178 340 122 197Z"/></clipPath>
+    <clipPath id="tronco"><path d="M308 308H492V600Q494 640 526 668L400 738 274 668Q306 640 308 600Z"/></clipPath>
+  </defs>
+  <path d="M112 148H688V199L626 356 576 318H492V598Q496 636 538 674L400 750 262 674Q304 636 308 598V318H224L174 356 112 199Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <!-- España -->
+  <g clip-path="url(#barra)">
+    <path d="M110 150H690V360H110Z" fill="#c60b1e"/>
+    <path d="M110 197H690V280H110Z" fill="#ffc400"/>
+    <g fill="#c60b1e"><path d="M250 224h44v34q0 18-22 20-22-2-22-20Z"/><path d="M230 236h9v40h-9zM305 236h9v40h-9z" fill="#a9a9a9"/><path d="M254 214q18-16 36 0l-3 8h-30Z"/></g>
+    <path d="M258 232h12v16h-12zM274 250h12v16h-12z" fill="#ffc400"/>
+  </g>
+  <g clip-path="url(#tronco)">
+    <!-- Rusia -->
+    <path d="M250 308H400V760H250Z" fill="#d52b1e"/>
+    <path d="M250 308H400V570H250Z" fill="#0039a6"/>
+    <path d="M250 308H400V441H250Z" fill="#fff"/>
+    <!-- Brasil -->
+    <path d="M400 308H550V760H400Z" fill="#009c3b"/>
+    <path d="M400 392 512 505 400 618Z" fill="#ffdf00"/>
+    <path d="M400 438a68 68 0 0 1 0 136Z" fill="#002776"/>
+    <path d="M400 474q40 2 67 28l-4 12q-27-24-63-27Z" fill="#fff"/>
+  </g>
+</svg>

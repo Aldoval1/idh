@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Progreso · Trodail RP</title>
+<meta name="description" content="Trodail RP: servidor de roleplay.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="pagina-progreso">
+<header class="nav">
+  <nav>
+    <div class="lado"><a href="index.html#inicio">Inicio</a><a href="index.html#funciones">Funcionalidades</a></div>
+    <a class="marca" href="index.html#inicio"><img data-logo src="assets/logo.svg" alt=""><span>Trodail</span><small>Trodail RP</small></a>
+    <div class="lado"><a href="progreso.html">Progreso</a><a data-discord>Discord</a></div>
+  </nav>
+</header>
+<main class="progreso">
+  <h1 class="titulo">Progreso del servidor</h1>
+  <p class="aviso" data-ejemplo hidden>Borrador: los estados están por confirmar</p>
+  <div id="global"></div>
+  <div class="herramientas">
+    <ul class="leyenda"><li class="hecho">Hecho</li><li class="proceso">En proceso</li><li class="pendiente">Pendiente</li></ul>
+    <button type="button" id="todo" class="enlace">Expandir todo</button>
+  </div>
+  <div id="lista"></div>
+  <noscript>Activa JavaScript para ver el progreso.</noscript>
+</main>
+<footer>Trodail RP</footer>
+<script src="data/config.js"></script>
+<script src="data/progreso.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/progreso.js"></script>
+</body>
+</html>

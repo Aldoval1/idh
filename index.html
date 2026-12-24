@@ -1,65 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Under Construction</title>
-    <style>
-        body {
-            font-family: sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
-        }
-        .container {
-            max-width: 600px;
-            padding: 20px;
-        }
-        .login-form {
-            margin-top: 30px;
-        }
-        input[type="password"] {
-            padding: 10px;
-            font-size: 16px;
-        }
-        button {
-            padding: 10px 20px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trodail RP</title>
+<meta name="description" content="Trodail RP: servidor de roleplay.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  // Antes de pintar: ¿primera visita? (?intro fuerza la animación)
+  try {
+    if (/[?&]intro\b/.test(location.search) || (!location.hash && !localStorage.getItem('trodail_intro')))
+      document.documentElement.classList.add('con-intro');
+  } catch (e) {}
+</script>
 </head>
 <body>
-    <div class="container">
-        <p>Hi professor Guyton, if you see this page it means I'm trying to make some little adjustments, will be shortly solved!</p>
 
-        <div class="login-form">
-            <input type="password" id="password" placeholder="Enter password">
-            <button onclick="checkPassword()">Enter</button>
-            <p id="error-msg" style="color: red; display: none;">Incorrect password.</p>
-        </div>
+<section id="intro" aria-label="Presentación">
+  <button id="saltar" type="button">Saltar intro</button>
+  <div class="escena portada">
+    <div class="fija">
+      <div class="centro"><img data-logo src="assets/logo.svg" alt="Logo de Trodail"><h2>Trodail</h2></div>
+      <p class="pista">Desliza para descubrir</p>
     </div>
+  </div>
+  <div id="capitulos"></div>
+  <div class="escena cierre">
+    <div class="fija"><div class="centro"><h2>Tu historia<br>empieza aquí.</h2><button class="btn oro" id="entrar" type="button">Entrar</button></div></div>
+  </div>
+</section>
 
-    <script>
-        function checkPassword() {
-            var pwd = document.getElementById("password").value;
-            if (pwd === "idhspring") {
-                window.location.href = "index_real.html";
-            } else {
-                document.getElementById("error-msg").style.display = "block";
-            }
-        }
+<div id="sitio">
+<header class="nav">
+  <nav>
+    <div class="lado"><a href="index.html#inicio">Inicio</a><a href="index.html#funciones">Funcionalidades</a></div>
+    <a class="marca" href="index.html#inicio"><img data-logo src="assets/logo.svg" alt=""><span>Trodail</span><small>Trodail RP</small></a>
+    <div class="lado"><a href="progreso.html">Progreso</a><a data-discord>Discord</a></div>
+  </nav>
+</header>
+<main>
+  <section id="inicio" class="heroe">
+    <div id="video" class="video"></div>
+    <div class="sobre">
+      <h1>Trodail</h1>
+      <p>Trodail RP</p>
+      <div class="botones">
+        <a class="btn oro" data-discord>Acceder a nuestro Discord</a>
+        <a class="btn cristal" href="progreso.html">Ver Progreso</a>
+      </div>
+    </div>
+  </section>
 
-        document.getElementById("password").addEventListener("keypress", function(event) {
-            if (event.key === "Enter") {
-                event.preventDefault();
-                checkPassword();
-            }
-        });
-    </script>
+  <section id="funciones" class="funciones">
+    <h2 class="titulo">Lo que te espera</h2>
+    <p class="aviso" data-ejemplo hidden>Borrador por confirmar</p>
+    <div id="rejilla" class="rejilla"></div>
+  </section>
+</main>
+<footer>Trodail RP · <a href="index.html?intro">Ver la intro otra vez</a></footer>
+</div>
+
+<script src="data/config.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/inicio.js"></script>
 </body>
 </html>
