@@ -15,6 +15,11 @@
   } else if (C.video) {
     const v = el('video');
     Object.assign(v, { src: C.video, autoplay: true, muted: true, loop: true, playsInline: true });
+    v.addEventListener('error', () => {
+      v.remove();
+      caja.classList.add('sin-video');
+      caja.parentElement.classList.remove('con-video');
+    });
     caja.append(v);
   } else {
     caja.classList.add('sin-video');

@@ -100,8 +100,8 @@ footer a { text-decoration: underline; }
 .nodo summary::-webkit-details-marker { display: none; }
 .fila { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
 .fila strong { font-size: 20px; }
-.fila strong::after { content: "›"; display: inline-block; margin-left: 10px; color: var(--c); transition: transform .2s; }
-.nodo[open] > summary strong::after { transform: rotate(90deg); }
+.fila strong::after { content: ""; display: inline-block; width: 8px; height: 8px; margin: 0 0 2px 12px; border: solid var(--c); border-width: 2px 2px 0 0; transform: rotate(45deg); transition: transform .2s; }
+.nodo[open] > summary strong::after { transform: rotate(135deg); }
 .cuenta { margin-left: auto; color: var(--suave); font-size: 14px; }
 .pct { color: var(--c); font-weight: 700; min-width: 3.2em; text-align: right; }
 .nodo .nodo { margin: 0 14px 12px; background: #fafafc; }
