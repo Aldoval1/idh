@@ -4,6 +4,7 @@
 
   // Video del héroe: archivo propio o YouTube; si no hay, fondo animado.
   const caja = document.getElementById('video');
+  if (C.video) caja.parentElement.classList.add('con-video');
   const yt = C.video.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/);
   if (yt) {
     const f = el('iframe');
@@ -19,7 +20,14 @@
     caja.classList.add('sin-video');
   }
 
-  document.querySelectorAll('[data-ejemplo]').forEach((n) => { n.hidden = !C.borrador; });
+  const paises = document.getElementById('lista-paises');
+  C.paises.forEach((p) => {
+    const t = el('article', 'pais');
+    t.style.setProperty('--c', p.color);
+    t.append(el('h3', '', p.nombre), el('p', 'lema', p.lema), el('p', '', `Capital: ${p.capital}`),
+      el('p', '', `Idioma: ${p.idioma}`), el('p', '', `Moneda: ${p.moneda}`));
+    paises.append(t);
+  });
 
   const rejilla = document.getElementById('rejilla');
   const capitulos = document.getElementById('capitulos');
@@ -34,7 +42,6 @@
     const centro = el('div', 'centro');
     fija.style.setProperty('--c', f.color);
     centro.append(el('span', 'num', String(i + 1).padStart(2, '0')), el('h2', '', f.titulo), el('p', '', f.texto));
-    if (C.borrador) centro.append(el('p', 'aviso', 'Borrador por confirmar'));
     fija.append(centro);
     escena.append(fija);
     capitulos.append(escena);

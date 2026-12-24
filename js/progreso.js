@@ -39,7 +39,7 @@
   }
 
   const lista = document.getElementById('lista');
-  P.categorias.forEach((c) => lista.append(nodo(c, '#f4bd45')));
+  P.categorias.forEach((c) => lista.append(nodo(c, '#a86500')));
 
   const total = resumen({ grupos: P.categorias });
   const g = document.getElementById('global');
